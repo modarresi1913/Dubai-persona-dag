@@ -1,0 +1,872 @@
+{
+  "metadata": {
+    "n_total": 1000000,
+    "n_sampled_for_stats": 100000,
+    "seed_base": 42,
+    "schema_version": "dubai-persona-dag-v2"
+  },
+  "calibration": {
+    "D-05_nationality": {
+      "label_en": "Nationality Group",
+      "targets": {
+        "Indian": 28.5,
+        "Pakistani": 10.0,
+        "Emirati": 9.0,
+        "Bangladeshi": 6.0,
+        "Filipino": 5.5,
+        "Egyptian": 4.5,
+        "British": 3.5
+      },
+      "actuals": {
+        "Indian": 30.0,
+        "Pakistani": 10.5,
+        "Emirati": 9.7,
+        "Bangladeshi": 6.3,
+        "Filipino": 5.7,
+        "Egyptian": 4.8,
+        "British": 3.6
+      },
+      "delta": {
+        "Indian": 1.5,
+        "Pakistani": 0.5,
+        "Emirati": 0.7,
+        "Bangladeshi": 0.3,
+        "Filipino": 0.2,
+        "Egyptian": 0.3,
+        "British": 0.1
+      },
+      "status": "OK"
+    },
+    "D-26_religion": {
+      "label_en": "Religion",
+      "targets": {
+        "Islam_Sunni": 60.0,
+        "Islam_Shiia": 14.5,
+        "Christianity": 12.9,
+        "Hinduism": 6.2,
+        "Buddhism": 3.2
+      },
+      "actuals": {
+        "Islam_Sunni": 60.0,
+        "Islam_Shiia": 14.7,
+        "Christianity": 11.9,
+        "Hinduism": 5.8,
+        "Buddhism": 2.7
+      },
+      "delta": {
+        "Islam_Sunni": 0.0,
+        "Islam_Shiia": 0.2,
+        "Christianity": -1.0,
+        "Hinduism": -0.4,
+        "Buddhism": -0.5
+      },
+      "status": "OK"
+    },
+    "D-01_visa_type": {
+      "label_en": "Visa / Residency Type",
+      "targets": {
+        "Employment": 52.0,
+        "Dependent": 15.0,
+        "Domestic_Worker": 6.0,
+        "Golden_Visa": 3.0
+      },
+      "actuals": {
+        "Employment": 51.0,
+        "Dependent": 13.0,
+        "Domestic_Worker": 5.2,
+        "Golden_Visa": 2.0
+      },
+      "delta": {
+        "Employment": -1.0,
+        "Dependent": -2.0,
+        "Domestic_Worker": -0.8,
+        "Golden_Visa": -1.0
+      },
+      "status": "OK"
+    },
+    "D-11_salary_aed": {
+      "label_en": "Monthly Salary (AED)",
+      "targets": {
+        "Under_5K": 15.0,
+        "5K_10K": 20.0,
+        "10K_15K": 18.0,
+        "15K_25K": 20.0,
+        "25K_35K": 12.0,
+        "35K_50K": 8.0,
+        "50K_100K": 5.0,
+        "Over_100K": 2.0
+      },
+      "actuals": {
+        "Under_5K": 13.6,
+        "5K_10K": 20.3,
+        "10K_15K": 15.8,
+        "15K_25K": 21.4,
+        "25K_35K": 13.1,
+        "35K_50K": 9.6,
+        "50K_100K": 4.4,
+        "Over_100K": 1.9
+      },
+      "delta": {
+        "Under_5K": -1.4,
+        "5K_10K": 0.3,
+        "10K_15K": -2.2,
+        "15K_25K": 1.4,
+        "25K_35K": 1.1,
+        "35K_50K": 1.6,
+        "50K_100K": -0.6,
+        "Over_100K": -0.1
+      },
+      "status": "OK"
+    },
+    "D-20_ownership": {
+      "label_en": "Ownership Status",
+      "targets": {
+        "Renter": 72.0,
+        "Owner_occupier": 15.0,
+        "Company_provided": 8.0
+      },
+      "actuals": {
+        "Renter": 71.8,
+        "Owner_occupier": 15.1,
+        "Company_provided": 8.0
+      },
+      "delta": {
+        "Renter": -0.2,
+        "Owner_occupier": 0.1,
+        "Company_provided": 0.0
+      },
+      "status": "OK"
+    },
+    "D-19_housing_type": {
+      "label_en": "Housing Type",
+      "targets": {
+        "Villa": 8.0,
+        "Apartment_2BR": 18.0,
+        "Shared_bedspace": 8.0,
+        "Labor_camp": 6.0
+      },
+      "actuals": {
+        "Villa": 7.6,
+        "Apartment_2BR": 16.8,
+        "Shared_bedspace": 8.9,
+        "Labor_camp": 6.4
+      },
+      "delta": {
+        "Villa": -0.4,
+        "Apartment_2BR": -1.2,
+        "Shared_bedspace": 0.9,
+        "Labor_camp": 0.4
+      },
+      "status": "OK"
+    },
+    "D-24_transport": {
+      "label_en": "Primary Transport Mode",
+      "targets": {
+        "Personal_car_owned": 45.0,
+        "Metro_Bus": 16.0,
+        "Company_transport": 8.0
+      },
+      "actuals": {
+        "Personal_car_owned": 42.8,
+        "Metro_Bus": 17.5,
+        "Company_transport": 9.6
+      },
+      "delta": {
+        "Personal_car_owned": -2.2,
+        "Metro_Bus": 1.5,
+        "Company_transport": 1.6
+      },
+      "status": "OK"
+    },
+    "D-38_payment_method": {
+      "label_en": "Preferred Payment Method",
+      "targets": {
+        "Credit_card": 28.0,
+        "Debit_card": 20.0,
+        "Cash": 18.0,
+        "Apple_Pay_Google_Pay": 15.0,
+        "Tabby_BNPL": 10.0
+      },
+      "actuals": {
+        "Credit_card": 30.7,
+        "Debit_card": 19.4,
+        "Cash": 17.4,
+        "Apple_Pay_Google_Pay": 14.5,
+        "Tabby_BNPL": 9.9
+      },
+      "delta": {
+        "Credit_card": 2.7,
+        "Debit_card": -0.6,
+        "Cash": -0.6,
+        "Apple_Pay_Google_Pay": -0.5,
+        "Tabby_BNPL": -0.1
+      },
+      "status": "OK"
+    }
+  },
+  "all_distributions": {
+    "D-04_region_origin": {
+      "label_en": "Region of Origin",
+      "group": "residency",
+      "distribution": {
+        "GCC": 1.1,
+        "Levant": 8.2,
+        "North_Africa": 6.9,
+        "Sub_Saharan_Africa": 1.1,
+        "South_Asia": 62.6,
+        "Southeast_Asia": 8.0,
+        "East_Asia": 1.7,
+        "Central_Asia_CIS": 2.3,
+        "Western_Europe": 4.0,
+        "Eastern_Europe": 1.2,
+        "North_America": 1.7,
+        "South_America": 0.6,
+        "Oceania": 0.6
+      }
+    },
+    "D-05_nationality": {
+      "label_en": "Nationality Group",
+      "group": "residency",
+      "distribution": {
+        "Emirati": 9.7,
+        "Indian": 30.0,
+        "Pakistani": 10.5,
+        "Bangladeshi": 6.3,
+        "Filipino": 5.7,
+        "British": 3.6,
+        "American": 1.6,
+        "Egyptian": 4.8,
+        "Syrian": 2.6,
+        "Lebanese": 2.0,
+        "Jordanian_Palestinian": 2.2,
+        "Chinese": 1.3,
+        "Russian": 1.3,
+        "Indonesian": 1.2,
+        "Sri_Lankan": 1.2,
+        "Nepali": 1.0,
+        "French": 0.9,
+        "German": 0.6,
+        "South_African": 0.5,
+        "Iranian": 0.5,
+        "Moroccan_Tunisian": 0.9,
+        "East_African": 0.5,
+        "Other_Arab": 3.2,
+        "Other_Western": 2.2,
+        "Other_Asian": 2.6,
+        "Other": 3.2
+      }
+    },
+    "D-01_visa_type": {
+      "label_en": "Visa / Residency Type",
+      "group": "residency",
+      "distribution": {
+        "Employment": 51.0,
+        "Freelance": 3.5,
+        "Golden_Visa": 2.0,
+        "Green_Visa": 1.3,
+        "Investor_Partner": 2.4,
+        "Student": 3.1,
+        "Dependent": 13.0,
+        "Property_Owner": 1.8,
+        "Tourist_30d": 3.5,
+        "Tourist_60d": 1.7,
+        "Tourist_90d": 1.3,
+        "Retirement": 0.4,
+        "Domestic_Worker": 5.2,
+        "Permanent_UAE_National": 9.7
+      }
+    },
+    "D-02_residency_duration": {
+      "label_en": "Duration of Stay in UAE",
+      "group": "residency",
+      "distribution": {
+        "New_arrival_under_6mo": 9.6,
+        "Short_6mo_2y": 19.1,
+        "Medium_2_5y": 23.7,
+        "Long_5_10y": 21.1,
+        "Very_long_10y_plus": 23.9,
+        "Born_in_UAE": 2.6
+      }
+    },
+    "D-03_visa_renewals": {
+      "label_en": "Number of Visa Renewals",
+      "group": "residency",
+      "distribution": {
+        "First_time": 32.5,
+        "2_3_times": 33.2,
+        "4_6_times": 23.5,
+        "7_plus_times": 10.8
+      }
+    },
+    "D-06_reason_dubai": {
+      "label_en": "Reason for Choosing Dubai",
+      "group": "residency",
+      "distribution": {
+        "Employment": 44.9,
+        "Business_Investment": 11.9,
+        "Family_reunion": 10.0,
+        "Education": 8.0,
+        "Tax_benefits": 7.2,
+        "Safety_Security": 8.1,
+        "Lifestyle": 5.0,
+        "Tourism_transition": 2.9,
+        "Birth": 2.0
+      }
+    },
+    "D-07_future_plan": {
+      "label_en": "Future Plans",
+      "group": "residency",
+      "distribution": {
+        "Settle_permanently": 15.1,
+        "Stay_5_10y": 24.8,
+        "Stay_2_5y": 25.3,
+        "Stay_under_2y": 14.9,
+        "Undecided": 11.9,
+        "Leaving_within_1y": 8.0
+      }
+    },
+    "D-08_employer_type": {
+      "label_en": "Employer Type",
+      "group": "employment",
+      "distribution": {
+        "Government": 6.0,
+        "Semi_Government": 8.0,
+        "Multinational": 18.0,
+        "Local_Private": 29.9,
+        "Free_Zone_Company": 15.0,
+        "Startup": 8.1,
+        "Self_Employed": 7.1,
+        "Not_Employed": 7.9
+      }
+    },
+    "D-09_industry": {
+      "label_en": "Industry",
+      "group": "employment",
+      "distribution": {
+        "Real_Estate_Property": 8.0,
+        "Oil_Gas": 2.9,
+        "Financial_Services": 7.0,
+        "Tourism_Hospitality": 10.0,
+        "Logistics_Trade": 9.9,
+        "Technology": 7.9,
+        "Healthcare": 5.9,
+        "Construction": 11.9,
+        "Retail": 7.8,
+        "Government_Admin": 6.0,
+        "Education": 4.9,
+        "Media_Marketing": 2.9,
+        "Aviation": 3.0,
+        "Legal": 1.5,
+        "Manufacturing": 2.1,
+        "F_B": 4.0,
+        "Domestic_Work": 3.0,
+        "Other": 1.5
+      }
+    },
+    "D-10_contract_type": {
+      "label_en": "Contract Type",
+      "group": "employment",
+      "distribution": {
+        "Unlimited": 45.0,
+        "Limited_2_3y": 24.9,
+        "Freelance_Project": 8.0,
+        "Part_time": 7.0,
+        "Probation": 5.1,
+        "Commission_based": 5.1,
+        "NA": 4.9
+      }
+    },
+    "D-11_salary_aed": {
+      "label_en": "Monthly Salary (AED)",
+      "group": "employment",
+      "distribution": {
+        "Under_5K": 13.6,
+        "5K_10K": 20.3,
+        "10K_15K": 15.8,
+        "15K_25K": 21.4,
+        "25K_35K": 13.1,
+        "35K_50K": 9.6,
+        "50K_100K": 4.4,
+        "Over_100K": 1.9
+      }
+    },
+    "D-12_benefits": {
+      "label_en": "Employee Benefits",
+      "group": "employment",
+      "distribution": {
+        "Housing_allowance": 20.0,
+        "Transport_allowance": 8.1,
+        "Education_allowance": 5.0,
+        "Health_insurance": 34.9,
+        "Annual_flight_ticket": 15.1,
+        "End_of_service_gratuity": 12.0,
+        "None": 5.0
+      }
+    },
+    "D-13_company_housing": {
+      "label_en": "Company-Provided Housing",
+      "group": "employment",
+      "distribution": {
+        "Company_villa": 3.0,
+        "Company_apartment": 7.0,
+        "Shared_company_accommodation": 10.0,
+        "No_company_housing": 80.0
+      }
+    },
+    "D-14_remittance_freq": {
+      "label_en": "Remittance Frequency",
+      "group": "employment",
+      "distribution": {
+        "Monthly_regular": 43.9,
+        "Quarterly": 22.9,
+        "Occasional": 13.6,
+        "Never": 19.6
+      }
+    },
+    "D-15_remittance_amount": {
+      "label_en": "Monthly Remittance (AED)",
+      "group": "employment",
+      "distribution": {
+        "Under_1K": 20.0,
+        "1K_3K": 25.3,
+        "3K_5K": 19.9,
+        "5K_10K": 14.9,
+        "Over_10K": 5.1,
+        "NA": 14.8
+      }
+    },
+    "D-16_debt_type": {
+      "label_en": "Active Debt Type",
+      "group": "employment",
+      "distribution": {
+        "Car_loan": 17.7,
+        "Personal_loan": 15.0,
+        "Credit_card": 12.1,
+        "Mortgage": 8.1,
+        "Multiple": 10.1,
+        "None": 37.0
+      }
+    },
+    "D-17_banking_type": {
+      "label_en": "Banking Type",
+      "group": "employment",
+      "distribution": {
+        "Conventional": 55.0,
+        "Islamic": 21.9,
+        "Both": 18.1,
+        "None": 5.0
+      }
+    },
+    "D-18_investment": {
+      "label_en": "Investment in Dubai",
+      "group": "employment",
+      "distribution": {
+        "Real_estate_buy_to_let": 10.0,
+        "Off_plan_property": 5.1,
+        "Stocks_DFM_ADX": 4.0,
+        "Crypto": 6.1,
+        "Gold": 4.1,
+        "Business": 5.0,
+        "None": 65.7
+      }
+    },
+    "D-19_housing_type": {
+      "label_en": "Housing Type",
+      "group": "housing",
+      "distribution": {
+        "Villa": 7.6,
+        "Apartment_Studio": 12.4,
+        "Apartment_1BR": 14.1,
+        "Apartment_2BR": 16.8,
+        "Apartment_3BR_plus": 15.1,
+        "Townhouse": 4.3,
+        "Hotel_aparthotel": 2.9,
+        "Shared_bedspace": 8.9,
+        "Labor_camp": 6.4,
+        "Company_provided": 5.8,
+        "With_family": 5.7
+      }
+    },
+    "D-20_ownership": {
+      "label_en": "Ownership Status",
+      "group": "housing",
+      "distribution": {
+        "Owner_occupier": 15.1,
+        "Renter": 71.8,
+        "Company_provided": 8.0,
+        "Living_with_family": 4.0,
+        "Other": 1.0
+      }
+    },
+    "D-21_neighborhood": {
+      "label_en": "Primary Neighborhood in Dubai",
+      "group": "housing",
+      "distribution": {
+        "Downtown_Burj_Khalifa": 6.1,
+        "Dubai_Marina_JBR": 10.1,
+        "Palm_Jumeirah": 4.0,
+        "JVC_JVT": 9.8,
+        "Business_Bay": 8.0,
+        "Deira": 6.1,
+        "Bur_Dubai": 4.9,
+        "Al_Barsha": 4.9,
+        "Mirdif": 4.0,
+        "Al_Qusais": 5.0,
+        "Silicon_Oasis_DIP": 5.0,
+        "Al_Furjan": 3.9,
+        "Damac_Hills": 3.1,
+        "Arabian_Ranches": 2.0,
+        "Discovery_Gardens": 4.0,
+        "International_City": 4.1,
+        "DIFC": 2.0,
+        "Al_Karama": 2.9,
+        "Umm_Suqeim": 2.0,
+        "Other_Dubai": 3.9,
+        "Outside_Dubai_commuter": 4.1
+      }
+    },
+    "D-22_city": {
+      "label_en": "City of Residence",
+      "group": "housing",
+      "distribution": {
+        "Dubai_main": 77.8,
+        "Sharjah_commuter": 12.0,
+        "Ajman_commuter": 4.0,
+        "Abu_Dhabi_commuter": 3.1,
+        "RAK": 2.1,
+        "Other_emirate": 1.0
+      }
+    },
+    "D-23_commute_time": {
+      "label_en": "One-way Commute Time",
+      "group": "housing",
+      "distribution": {
+        "Under_15min": 19.9,
+        "15_30min": 30.1,
+        "30_45min": 24.9,
+        "45_60min": 15.1,
+        "60_90min": 7.1,
+        "Over_90min": 3.0
+      }
+    },
+    "D-24_transport": {
+      "label_en": "Primary Transport Mode",
+      "group": "housing",
+      "distribution": {
+        "Personal_car_owned": 42.8,
+        "Personal_car_leased": 8.0,
+        "Careem_Hala_ridehail": 11.6,
+        "Taxi": 4.8,
+        "Metro_Bus": 17.5,
+        "Company_transport": 9.6,
+        "Walking_Bicycle": 3.8,
+        "Motorcycle": 1.8
+      }
+    },
+    "D-25_household": {
+      "label_en": "Household Composition",
+      "group": "housing",
+      "distribution": {
+        "Lives_alone": 18.0,
+        "With_spouse": 15.1,
+        "Nuclear_family_2_4": 30.1,
+        "Extended_family_5_plus": 11.9,
+        "Shared_roommates": 14.9,
+        "Company_barracks": 9.9
+      }
+    },
+    "D-26_religion": {
+      "label_en": "Religion",
+      "group": "culture",
+      "distribution": {
+        "Islam_Sunni": 60.0,
+        "Islam_Shiia": 14.7,
+        "Christianity": 11.9,
+        "Hinduism": 5.8,
+        "Buddhism": 2.7,
+        "Sikhism": 1.3,
+        "Jainism": 0.8,
+        "Other": 1.0,
+        "None_Agnostic": 1.6
+      }
+    },
+    "D-27_religiosity": {
+      "label_en": "Level of Religious Observance",
+      "group": "culture",
+      "distribution": {
+        "Very_observant": 15.2,
+        "Moderately_observant": 30.0,
+        "Culturally_affiliated": 24.8,
+        "Non_practicing": 15.0,
+        "NA": 15.0
+      }
+    },
+    "D-28_dietary": {
+      "label_en": "Dietary Requirements",
+      "group": "culture",
+      "distribution": {
+        "Halal_only": 69.4,
+        "Vegetarian": 10.6,
+        "Vegan": 2.2,
+        "No_beef": 3.0,
+        "No_pork": 2.0,
+        "Gluten_free": 1.1,
+        "Nut_allergy": 1.1,
+        "No_restriction": 10.7
+      }
+    },
+    "D-29_spoken_languages": {
+      "label_en": "Primary Spoken Language",
+      "group": "culture",
+      "distribution": {
+        "Arabic_native": 5.9,
+        "Arabic_conversational": 4.0,
+        "English_native": 4.0,
+        "English_conversational": 19.9,
+        "Hindi_Urdu": 34.6,
+        "Tagalog": 5.0,
+        "Malayalam": 7.8,
+        "Bengali": 4.9,
+        "Russian": 2.0,
+        "Mandarin": 1.5,
+        "Farsi_Dari": 1.0,
+        "French": 0.8,
+        "Other": 8.7
+      }
+    },
+    "D-30_arabic_proficiency": {
+      "label_en": "Arabic Proficiency",
+      "group": "culture",
+      "distribution": {
+        "Native": 24.5,
+        "Advanced_C1_C2": 6.0,
+        "Intermediate_B1_B2": 13.8,
+        "Basic_A1_A2": 11.6,
+        "None": 44.1
+      }
+    },
+    "D-31_education_location": {
+      "label_en": "Education Location",
+      "group": "culture",
+      "distribution": {
+        "Educated_in_UAE": 20.2,
+        "Educated_home_country": 45.0,
+        "Educated_western": 19.9,
+        "Educated_multiple_countries": 14.9
+      }
+    },
+    "D-32_school_type": {
+      "label_en": "Children School Type",
+      "group": "culture",
+      "distribution": {
+        "Government_school": 5.8,
+        "Private_Indian_CBSE_ICSE": 21.5,
+        "Private_British": 28.1,
+        "Private_American": 13.2,
+        "Private_IB": 9.1,
+        "Private_Arabic": 5.5,
+        "No_school_age_children": 16.8
+      }
+    },
+    "D-33_seasonal_lifestyle": {
+      "label_en": "Seasonal Lifestyle Pattern",
+      "group": "culture",
+      "distribution": {
+        "Summer_indoor_mall_cinema": 24.7,
+        "Summer_travel_escape": 15.1,
+        "Winter_outdoor_beach_desert": 20.1,
+        "Year_round_indoor_worker": 25.1,
+        "Year_round_active": 15.1
+      }
+    },
+    "D-34_cultural_celebrations": {
+      "label_en": "Cultural Celebrations",
+      "group": "culture",
+      "distribution": {
+        "Ramadan_Eid_observant": 44.6,
+        "Ramadan_Eid_casual": 22.2,
+        "Diwali_celebration": 4.6,
+        "Christmas_celebration": 3.4,
+        "Nowruz_celebration": 2.6,
+        "Onam_Pongal": 6.1,
+        "Other_cultural": 3.8,
+        "None": 12.6
+      }
+    },
+    "D-35_dress_preference": {
+      "label_en": "Public Dress Preference",
+      "group": "culture",
+      "distribution": {
+        "Traditional_Abaya_Kandura": 15.1,
+        "Modest_western": 30.1,
+        "Casual_western": 34.8,
+        "Business_formal": 11.9,
+        "National_for_occasions": 8.0
+      }
+    },
+    "D-36_cultural_integration": {
+      "label_en": "Cultural Integration Level",
+      "group": "culture",
+      "distribution": {
+        "Strongly_home_culture": 30.0,
+        "Bicultural_home_UAE": 35.0,
+        "Highly_UAE_integrated": 19.9,
+        "Global_citizen": 15.1
+      }
+    },
+    "D-37_apps": {
+      "label_en": "Primary App Usage",
+      "group": "digital",
+      "distribution": {
+        "Dubai_Now": 5.1,
+        "Careem": 15.0,
+        "Hala_Taxi": 5.1,
+        "Talabat": 17.9,
+        "Noon": 10.0,
+        "Amazon_AE": 7.9,
+        "Carriage": 3.0,
+        "Instashop": 3.9,
+        "Property_Finder_Bayut": 4.1,
+        "RTA_Smart_Drive": 4.0,
+        "Banking_app": 8.1,
+        "WhatsApp": 10.0,
+        "Telegram": 6.0
+      }
+    },
+    "D-38_payment_method": {
+      "label_en": "Preferred Payment Method",
+      "group": "digital",
+      "distribution": {
+        "Credit_card": 30.7,
+        "Debit_card": 19.4,
+        "Cash": 17.4,
+        "Apple_Pay_Google_Pay": 14.5,
+        "Tabby_BNPL": 9.9,
+        "Bank_transfer": 5.3,
+        "Crypto": 2.7
+      }
+    },
+    "D-39_price_sensitivity": {
+      "label_en": "Price Sensitivity",
+      "group": "digital",
+      "distribution": {
+        "Very_price_sensitive": 19.9,
+        "Moderate": 34.9,
+        "Low_sensitivity": 25.1,
+        "Premium_only": 12.1,
+        "Status_driven": 8.0
+      }
+    },
+    "D-40_shopping_style": {
+      "label_en": "Shopping Style",
+      "group": "digital",
+      "distribution": {
+        "Mall_enthusiast": 20.1,
+        "Occasional_mall": 19.7,
+        "Online_first": 22.1,
+        "Hybrid": 18.1,
+        "Discount_hunter": 11.9,
+        "Luxury_boutique": 8.1
+      }
+    },
+    "D-41_dining_preference": {
+      "label_en": "Dining-Out Preference",
+      "group": "digital",
+      "distribution": {
+        "Street_food_Shawarma": 14.9,
+        "Casual_50_100_AED": 24.9,
+        "Mid_range_100_250_AED": 18.1,
+        "Fine_dining_250_plus_AED": 7.0,
+        "Hotel_brunch": 5.0,
+        "Home_cooking_dominant": 18.2,
+        "Delivery_apps_dominant": 11.9
+      }
+    },
+    "D-42_healthcare_preference": {
+      "label_en": "Healthcare Preference",
+      "group": "digital",
+      "distribution": {
+        "Government_hospital_clinic": 13.8,
+        "Private_basic_insurance": 48.6,
+        "Private_premium_insurance": 20.3,
+        "No_insurance_self_pay": 4.1,
+        "Medical_tourist": 4.7,
+        "Alternative_medicine": 8.5
+      }
+    },
+    "D-43_leisure_activities": {
+      "label_en": "Leisure Activities",
+      "group": "digital",
+      "distribution": {
+        "Beach_water_sports": 10.0,
+        "Desert_safari": 5.0,
+        "Cricket": 9.8,
+        "Football": 8.0,
+        "Golf": 3.0,
+        "Padel": 6.0,
+        "Gym_fitness": 15.1,
+        "Mall_cinema": 18.2,
+        "Gaming": 10.2,
+        "Brunch_socializing": 8.0,
+        "Cycling_AlQudra": 6.9
+      }
+    },
+    "D-44_gov_services": {
+      "label_en": "Government Services Usage",
+      "group": "digital",
+      "distribution": {
+        "Fully_online": 30.2,
+        "Mostly_online": 29.8,
+        "Mixed": 25.0,
+        "Mostly_in_person": 9.9,
+        "Never_used": 5.1
+      }
+    },
+    "D-45_tech_familiarity": {
+      "label_en": "Tech/AI Familiarity",
+      "group": "digital",
+      "distribution": {
+        "AI_power_user": 7.9,
+        "Tech_savvy": 21.9,
+        "Average_user": 40.3,
+        "Basic_user": 22.0,
+        "Tech_avoidant": 8.0
+      }
+    },
+    "D-46_insurance_type": {
+      "label_en": "Health Insurance Type",
+      "group": "health",
+      "distribution": {
+        "EBP_basic": 20.1,
+        "Enhanced_plan": 29.9,
+        "Comprehensive_premium": 20.2,
+        "No_insurance": 5.0,
+        "Gov_provided": 9.9,
+        "Employer_unknown_tier": 14.9
+      }
+    },
+    "D-47_dental_visit": {
+      "label_en": "Dental Visit Frequency",
+      "group": "health",
+      "distribution": {
+        "Regular_6monthly": 15.0,
+        "Annual": 25.1,
+        "When_needed": 35.0,
+        "Avoids_dentist": 20.0,
+        "Dental_tourist": 5.0
+      }
+    },
+    "D-48_mental_health_access": {
+      "label_en": "Mental Health Access",
+      "group": "health",
+      "distribution": {
+        "Has_therapist": 5.1,
+        "Interested_no_access": 14.9,
+        "Cultural_barrier": 20.0,
+        "Financial_barrier": 14.9,
+        "Not_interested": 24.9,
+        "Informal_support": 20.2
+      }
+    }
+  }
+}
